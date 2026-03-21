@@ -1,2 +1,2 @@
 Pierwszy projekt w git :D
-Moj projekt - wersja A
+Moj projekt - wersja final
